@@ -3,28 +3,28 @@
 class Instadeploy < Formula
   desc "Instant, agent-native deploys that keep working when CI is down"
   homepage "https://github.com/djabiridrissou/instadeploy-releases"
-  version "0.7.0"
+  version "0.7.1"
   license "Apache-2.0"
 
   on_macos do
     on_arm do
       url "https://github.com/djabiridrissou/instadeploy-releases/releases/download/v#{version}/instadeploy_#{version}_darwin_arm64.tar.gz"
-      sha256 "898159e0e02ca3affe8b211bc7ca03824b21e5267d9899a9eb608423370d8fe3"
+      sha256 "fb34dd49d3afb962df1c011a1eba9b146ae3d830b53a1f0aac415b54bfe05b1b"
     end
     on_intel do
       url "https://github.com/djabiridrissou/instadeploy-releases/releases/download/v#{version}/instadeploy_#{version}_darwin_amd64.tar.gz"
-      sha256 "6ce6dc7a42533f857b5eee23fdc07882561ac7fcadf28a4b1c55654961bbbae6"
+      sha256 "31fca7f498fcbc13f1cf504a492933bb9cf8bc31d03a491a5a69cb5d7aac1a53"
     end
   end
 
   on_linux do
     on_arm do
       url "https://github.com/djabiridrissou/instadeploy-releases/releases/download/v#{version}/instadeploy_#{version}_linux_arm64.tar.gz"
-      sha256 "32dfe11ab12cda77f00e0d61d7d4b5b32e92a0496a09c5d08dcc991755991114"
+      sha256 "a8ea176b9dee38497229b3dcf8780b4d1e76f5a35f8d706f2e958a7e38856ae9"
     end
     on_intel do
       url "https://github.com/djabiridrissou/instadeploy-releases/releases/download/v#{version}/instadeploy_#{version}_linux_amd64.tar.gz"
-      sha256 "03b7d8b60c9509887310d42d0fbcfebb2909f237f580b202c2ba06df43391a8e"
+      sha256 "7474f41c9c38df7c39d47dee61b2c14e1f5dec24e033cf6999b206e35c1ef78f"
     end
   end
 
